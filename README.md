@@ -19,7 +19,7 @@ A collection of flatpak wrapped GUI apps.
 
 ### HMCL
 
-![](https://hmcl.huangyuhui.net/assets/img/main_page.webp)
+![](net.huangyuhui.HMCL/images/main_page.webp)
 
 - [Source Code](https://github.com/HMCL-dev/HMCL)
 - [Home Page](https://hmcl.huangyuhui.net/)
