@@ -1,6 +1,6 @@
 id: io.github.chen08209.FlClash
 runtime: org.freedesktop.Platform
-runtime-version: '23.08'
+runtime-version: '25.08'
 sdk: org.freedesktop.Sdk
 separate-locales: false
 command: AppRun
@@ -30,8 +30,8 @@ modules:
     sources:
       - type: file
         dest-filename: FlClash.AppImage
-        url: https://github.com/chen08209/FlClash/releases/download/v0.8.87/FlClash-0.8.87-linux-amd64.AppImage
-        sha256: b6d016d0cc85f0f76cc1f7b6fc5407d1f7a328dce36076b5e35255eb744942d5
+        url: https://github.com/chen08209/FlClash/releases/download/v0.8.90/FlClash-0.8.90-linux-amd64.AppImage
+        sha256: 4c45fd70be034d33d55aeeaea1c2eb33bf4d6f444d54611165c7e194052c1d95
         only-arches:
           - x86_64
 
