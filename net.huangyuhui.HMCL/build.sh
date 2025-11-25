@@ -18,4 +18,4 @@ flatpak-builder --force-clean --install-deps-from=flathub --repo=repo builddir $
 flatpak build-bundle repo ${FLATPAK_APPID}.flatpak ${FLATPAK_APPID} master --runtime-repo=https://flathub.org/repo/flathub.flatpakrepo
 
 # Create hash file
-sha1sum ${FLATPAK_APPID}.flatpak > ${FLATPAK_APPID}.flatpak.sha1
+sha1sum ${FLATPAK_APPID}.flatpak | tee ${FLATPAK_APPID}.flatpak.sha1

@@ -1,6 +1,6 @@
 id: net.huangyuhui.HMCL
 runtime: org.freedesktop.Platform
-runtime-version: '24.08'
+runtime-version: '25.08'
 sdk: org.freedesktop.Sdk
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.openjdk21
@@ -34,8 +34,8 @@ modules:
     sources:
       - type: file
         dest-filename: HMCL.sh
-        url: https://github.com/HMCL-dev/HMCL/releases/download/release-3.6.15/HMCL-3.6.15.sh
-        sha256: 2e09149d7158749aac27a52fd395872abdfb3c3a18dec01d18085f7ecc5a530c
+        url: https://github.com/HMCL-dev/HMCL/releases/download/v3.7.6/HMCL-3.7.6.sh
+        sha256: 8045e085c38a88937e0fc0c5deb2af4c957dfdfc057b981fdaa74682b036e278
 
       - type: file
         path: net.huangyuhui.HMCL.desktop

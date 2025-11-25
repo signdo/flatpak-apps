@@ -31,7 +31,8 @@
   <url type="homepage">https://hmcl.huangyuhui.net/</url>
   <url type="bugtracker">https://github.com/HMCL-dev/HMCL/issues</url>
   <releases>
-    <release version="v3.6.15" date="2025-07-19"/>
+    <release version="3.7.6" date="2025-11-22"/>
+    <release version="3.6.15" date="2025-07-19"/>
   </releases>
   <content_rating type="oars-1.1"/>
 </component>
