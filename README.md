@@ -32,7 +32,7 @@ HMCL has amazing cross-platform capabilities. Not only does it run on different 
 
 ![](https://raw.githubusercontent.com/chen08209/FlClash/8d4931c09365b47b2d799f3cbf705b9c697609c7/snapshots/desktop.gif)
 
-- [Source Code](github.com/chen08209/FlClash)
+- [Source Code](https://github.com/chen08209/FlClash)
 
 A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free.
 
