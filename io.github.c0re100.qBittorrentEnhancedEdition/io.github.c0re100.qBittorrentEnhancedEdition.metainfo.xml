@@ -35,7 +35,8 @@ stable and provides unicode support as well as many features.</p>
   <url type="homepage">https://github.com/c0re100/qBittorrent-Enhanced-Edition</url>
   <url type="bugtracker">https://github.com/c0re100/qBittorrent-Enhanced-Edition/issues</url>
   <releases>
-    <release version="v5.1.2.10" date="2025-07-9"/>
+    <release version="5.1.3.10" date="2025-11-16"/>
+    <release version="5.1.2.10" date="2025-07-9"/>
   </releases>
   <content_rating type="oars-1.1"/>
 </component>
