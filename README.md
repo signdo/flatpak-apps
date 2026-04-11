@@ -19,7 +19,7 @@ A collection of flatpak wrapped GUI apps.
 
 ### HMCL
 
-![](net.huangyuhui.HMCL/images/main_page.webp)
+![](https://raw.githubusercontent.com/signdo/flatpak-apps/refs/heads/main/net.huangyuhui.HMCL/images/main_page.webp)
 
 - [Source Code](https://github.com/HMCL-dev/HMCL)
 - [Home Page](https://hmcl.huangyuhui.net/)
@@ -30,9 +30,7 @@ HMCL has amazing cross-platform capabilities. Not only does it run on different 
 
 ### FlClash
 
-<p style="text-align: center;">
-    <img alt="desktop" src="io.github.chen08209.FlClash/images/desktop.gif">
-</p>
+![](https://raw.githubusercontent.com/signdo/flatpak-apps/refs/heads/main/io.github.chen08209.FlClash/images/desktop.gif)
 
 - [Source Code](https://github.com/chen08209/FlClash)
 
@@ -46,7 +44,7 @@ A multi-platform proxy client based on ClashMeta, simple and easy to use, open-s
 
 ### qBittorrent Enhanced Edition
 
-![](io.github.c0re100.qBittorrentEnhancedEdition/images/1.webp)
+![](https://raw.githubusercontent.com/signdo/flatpak-apps/refs/heads/main/io.github.c0re100.qBittorrentEnhancedEdition/images/1.webp)
 
 - [Source Code](https://github.com/c0re100/qBittorrent-Enhanced-Edition)
 

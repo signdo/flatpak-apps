@@ -19,7 +19,7 @@ A collection of flatpak wrapped GUI apps.
 
 ### qBittorrent Enhanced Edition
 
-![](io.github.c0re100.qBittorrentEnhancedEdition/images/1.webp)
+![](https://raw.githubusercontent.com/signdo/flatpak-apps/refs/heads/main/io.github.c0re100.qBittorrentEnhancedEdition/images/1.webp)
 
 - [Source Code](https://github.com/c0re100/qBittorrent-Enhanced-Edition)
 
