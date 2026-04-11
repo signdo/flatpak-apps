@@ -44,7 +44,7 @@ A multi-platform proxy client based on ClashMeta, simple and easy to use, open-s
 
 ### qBittorrent Enhanced Edition
 
-![](https://www.qbittorrent.org/img/screenshots/linux/1.webp)
+![](io.github.c0re100.qBittorrentEnhancedEdition/images/1.webp)
 
 - [Source Code](https://github.com/c0re100/qBittorrent-Enhanced-Edition)
 
