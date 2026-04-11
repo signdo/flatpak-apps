@@ -19,7 +19,7 @@ A collection of flatpak wrapped GUI apps.
 
 ### FlClash
 
-![](https://raw.githubusercontent.com/chen08209/FlClash/8d4931c09365b47b2d799f3cbf705b9c697609c7/snapshots/desktop.gif)
+![](io.github.chen08209.FlClash/images/desktop.gif)
 
 - [Source Code](https://github.com/chen08209/FlClash)
 

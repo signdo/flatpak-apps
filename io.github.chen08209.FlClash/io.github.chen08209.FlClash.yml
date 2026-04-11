@@ -30,8 +30,8 @@ modules:
     sources:
       - type: file
         dest-filename: FlClash.AppImage
-        url: https://github.com/chen08209/FlClash/releases/download/v0.8.90/FlClash-0.8.90-linux-amd64.AppImage
-        sha256: 4c45fd70be034d33d55aeeaea1c2eb33bf4d6f444d54611165c7e194052c1d95
+        url: https://github.com/chen08209/FlClash/releases/download/v0.8.92/FlClash-0.8.92-linux-amd64.AppImage
+        sha256: 8f3743fe8980449329f31f8d4fbfa08b8b8be0180796ca68935dfaa9458e2f7d
         only-arches:
           - x86_64
 
