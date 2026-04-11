@@ -34,8 +34,8 @@ modules:
     sources:
       - type: file
         dest-filename: HMCL.sh
-        url: https://github.com/HMCL-dev/HMCL/releases/download/v3.7.6/HMCL-3.7.6.sh
-        sha256: 8045e085c38a88937e0fc0c5deb2af4c957dfdfc057b981fdaa74682b036e278
+        url: https://github.com/HMCL-dev/HMCL/releases/download/v3.12.4/HMCL-3.12.4.sh
+        sha256: 9e2ffba78c6be9518eee5982f6c896ea6a5f89c0c5daa50854e5aa948a0208db
 
       - type: file
         path: net.huangyuhui.HMCL.desktop
