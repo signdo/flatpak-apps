@@ -1,9 +1,9 @@
 id: net.huangyuhui.HMCL
 runtime: org.freedesktop.Platform
-runtime-version: '25.08'
+runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 sdk-extensions:
-  - org.freedesktop.Sdk.Extension.openjdk21
+  - org.freedesktop.Sdk.Extension.openjdk25
 separate-locales: false
 command: HMCL
 
@@ -22,7 +22,7 @@ modules:
   - name: openjdk
     buildsystem: simple
     build-commands:
-      - /usr/lib/sdk/openjdk21/install.sh
+      - /usr/lib/sdk/openjdk25/install.sh
 
   - name: HMCL
     buildsystem: simple
@@ -34,8 +34,8 @@ modules:
     sources:
       - type: file
         dest-filename: HMCL.sh
-        url: https://github.com/HMCL-dev/HMCL/releases/download/v3.12.4/HMCL-3.12.4.sh
-        sha256: 9e2ffba78c6be9518eee5982f6c896ea6a5f89c0c5daa50854e5aa948a0208db
+        url: https://github.com/HMCL-dev/HMCL/releases/download/v3.17.3/HMCL-3.17.3.sh
+        sha256: 71e5043b098d2bde41a9e00e610887f7903e4ace1a90ce4c2a2565578eff4e61
 
       - type: file
         path: net.huangyuhui.HMCL.desktop
